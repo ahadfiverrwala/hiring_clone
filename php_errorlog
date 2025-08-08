@@ -1,0 +1,10 @@
+[19-Apr-2025 12:25:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'type' in 'where clause' in /home/customer/www/rsoa116.rehan.school/public_html/Hiring.Cafe/index.php:7
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/Hiring.Cafe/index.php(7): mysqli->query('SELECT * FROM j...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/Hiring.Cafe/index.php on line 7
+[19-Apr-2025 12:25:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'type' in 'where clause' in /home/customer/www/rsoa116.rehan.school/public_html/Hiring.Cafe/index.php:7
+Stack trace:
+#0 /home/customer/www/rsoa116.rehan.school/public_html/Hiring.Cafe/index.php(7): mysqli->query('SELECT * FROM j...')
+#1 {main}
+  thrown in /home/customer/www/rsoa116.rehan.school/public_html/Hiring.Cafe/index.php on line 7
